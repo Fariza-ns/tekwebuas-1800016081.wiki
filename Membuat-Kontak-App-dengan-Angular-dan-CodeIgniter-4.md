@@ -8,8 +8,10 @@ Sebelumnya kita akan membagi projek ini menjadi 3 bagian:
 
 **Bagian 1 (Front End Angular)**
 
-**1. Mengaktifkan Angular **
+**1. Mengaktifkan Angular**
 Aktifkan angular dengan syarat harus ada NodeJs dan NPM-nya. Jika sudah buat folder di command promt (cmd) ng new tekweblanjutUas. Buka folder tersebut, kemudian buka cmd aktifkan angular dengan mengetikkan perintah "ng serve". Untuk membuat Daftar Kontak App kita mulai dari membuat beberapa halaman/component pada angular kemudian membuat tampilan atau UI desainnya.
+
+![u-1](https://user-images.githubusercontent.com/62318343/88689252-d9bc8b80-d12c-11ea-8d97-3563492aadd4.png)
 
 _ng g c login_
 _ng g c kontak_
@@ -18,6 +20,8 @@ _ng g c kontak_
 Untuk membuat tampilan dari aplikasi, disini saya menggunakan material desain dari google. Untuk menggunakannya kita perlu menginstallnya dulu dengan perintah berikut.
 
 ng add @angular/material
+
+![u-2](https://user-images.githubusercontent.com/62318343/88689253-da552200-d12c-11ea-860c-fa3696cbd09a.png)
 
 Kemudian buat folder material di dalam folder app, lalu di folder material buat sebuah file dengan nama material.ts untuk memasukkan beberapa komponen material design.
 
