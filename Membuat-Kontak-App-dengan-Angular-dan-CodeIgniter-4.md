@@ -11,26 +11,30 @@ Sebelumnya kita akan membagi projek ini menjadi 3 bagian:
 **1. Mengaktifkan Angular**
 Aktifkan angular dengan syarat harus ada NodeJs dan NPM-nya. Jika sudah buat folder di command promt (cmd) ng new tekweblanjutUas. Buka folder tersebut, kemudian buka cmd aktifkan angular dengan mengetikkan perintah "ng serve". Untuk membuat Daftar Kontak App kita mulai dari membuat beberapa halaman/component pada angular kemudian membuat tampilan atau UI desainnya.
 
-![u-1](https://user-images.githubusercontent.com/62318343/88689252-d9bc8b80-d12c-11ea-8d97-3563492aadd4.png)
-
 _ng g c login_
 _ng g c kontak_
+
+![u-1](https://user-images.githubusercontent.com/62318343/88689252-d9bc8b80-d12c-11ea-8d97-3563492aadd4.png)
 
 **2. Instal Material Design**
 Untuk membuat tampilan dari aplikasi, disini saya menggunakan material desain dari google. Untuk menggunakannya kita perlu menginstallnya dulu dengan perintah berikut.
 
 ng add @angular/material
 
-![u-2](https://user-images.githubusercontent.com/62318343/88689253-da552200-d12c-11ea-860c-fa3696cbd09a.png)
-
 Kemudian buat folder material di dalam folder app, lalu di folder material buat sebuah file dengan nama material.ts untuk memasukkan beberapa komponen material design.
 
-Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita buat.
+![u-2](https://user-images.githubusercontent.com/62318343/88689253-da552200-d12c-11ea-860c-fa3696cbd09a.png)
+
+Kemudian buka app.module.ts dan tambahkan module material desain yang sudah DIbuat.
+
+![u-3](https://user-images.githubusercontent.com/62318343/88689258-db864f00-d12c-11ea-8377-585b98de1805.png)
 
 **3. Mengatur routing**
 Untuk mempermudahkan navigasi antarhalaman maka routingnya perlu diatur.
 
 Buka app-routing.module.ts kemudian import LoginComponent dan KontakComponent lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
+
+![u-5](https://user-images.githubusercontent.com/62318343/88689266-dcb77c00-d12c-11ea-9ef1-e6bf9c18a30d.png)
 
 **4. Membuat desain UI halaman utama**
 
@@ -39,20 +43,42 @@ router-outlet kita gunakan untuk menampung atau menampilkan halaman yang sudah k
 
 Lanjut ke file login.component.html kita akan membuat tampilan form login sederhana, kodenya adalah berikut.
 
+![u-6](https://user-images.githubusercontent.com/62318343/88689268-dd501280-d12c-11ea-80d9-1219833ca692.png)
+
 Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
 
-tambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form
-Selanjutnya buka file login.component.ts disini kita akan menambahkan data dan fungsi untuk login ke aplikasi todo, kita pakai logika if disini, dan ini kita buat sementara saja sebelum nantinya kita masuk ke bagain backend dan database, oke sesuaikan kodenya seperti ini.
-kemudian kita lanjut mengatur tampilan halaman todo, buka todo.component.html kemudian tambahkan kode html berikut.
-elanjutnya kita akan membuat dialog untuk menambahkan data / kegiatan. Saya menggunakan komponen dialog material desain.
+![u-7](https://user-images.githubusercontent.com/62318343/88689272-de813f80-d12c-11ea-9804-b5a8a1d10a32.png)
+
+tambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form. Selanjutnya buka file login.component.ts disini kita akan menambahkan data dan fungsi untuk login ke aplikasi kontak, kita pakai logika if disini, dan ini kita buat sementara saja sebelum nantinya kita masuk ke bagain backend dan database.
+
+![u-8](https://user-images.githubusercontent.com/62318343/88689276-dfb26c80-d12c-11ea-8435-f23ecbcca322.png)
+
+![u-9](https://user-images.githubusercontent.com/62318343/88689279-e0e39980-d12c-11ea-843f-8d8dbe120ace.png)
+
+kemudian kita lanjut mengatur tampilan halaman kontak, buka kontak.component.html kemudian tambahkan kode html berikut.
+selanjutnya kita akan membuat dialog untuk menambahkan data / kegiatan. Saya menggunakan komponen dialog material desain.
+
+![u-10](https://user-images.githubusercontent.com/62318343/88689283-e214c680-d12c-11ea-8dac-fb3da3c0a497.png)
 
 Sebelumnya buat dulu komponen baru untuk tambah data, ketikka perintah berikut.
 
 ng g c tambah-data
+
+![u-11](https://user-images.githubusercontent.com/62318343/88689288-e2ad5d00-d12c-11ea-895f-6a3c0766e25a.png)
+
 Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya.
-Karena kita akan menampilkan dialog, maka buka app.module.ts dan tambahkan entryComponents berikut.
-pada todo.component.ts tambahkan kode berikut.
-Fungsi buatKegiatan() berfungsi untuk menampilkan dialog tambah-data yang sudah kita buat, sehingga tampilannya menjadi seperti ini.
+
+![u-12](https://user-images.githubusercontent.com/62318343/88689292-e345f380-d12c-11ea-9295-6f2857786442.png)
+
+Karena kita akan menampilkan dialog, maka buka app.module.ts dan tambahkan entryComponents 
+
+![u-13](https://user-images.githubusercontent.com/62318343/88689299-e50fb700-d12c-11ea-8a6a-c317d08dfd16.png)
+
+pada kontak.component.ts tambahkan kode berikut.
+
+![u-14](https://user-images.githubusercontent.com/62318343/88689303-e5a84d80-d12c-11ea-8246-18b8dffe9ef5.png)
+
+![u-15](https://user-images.githubusercontent.com/62318343/88689307-e640e400-d12c-11ea-8c42-72ff598b5958.png)
 
 **Bagian 2 membuat back end (codeigniter 4)**
 
@@ -60,44 +86,56 @@ Pada bagian yang kedua ini saya akan membuat bagian back end dari aplikasi yang 
 
 **5. Install codeigniter 4**
 
-Pertama download dulu coigniter 4 Kemudian extract hasil download tersebut dan ganti nama foldernya menjadi restapi_ci4
-
-Silahkan buka project rest api tersebut ke dalam kode editor favorit kalian. Untuk menjalankan project codeigniter, masuk dulu ke folder projectnya lalu klik kanan open terminal or cmd dan ketikkan perintah php spark serve
+Pertama download dulu coigniter 4 Kemudian extract hasil download tersebut dan ganti nama foldernya menjadi restapi_ci4. Untuk menjalankan project codeigniter, masuk dulu ke folder projectnya lalu klik kanan open terminal or cmd dan ketikkan perintah php spark serve
 
 Jangan lupa untuk mengganti CI_ENVIRONMENT = production menjadi CI_ENVIRONMENT = development pada file .env (jika namanya env ubah menjadi .env)
 
-Untuk lebih jelasnya saya pernah membuat video instalasi, bisa diliat pada Cara Install Codeigniter 4
 
 **6. Koneksi ke database**
 
-Sebelumnya silahkan buat databasenya terlebih dahulu, disini saya membuat database dengan nama rest_ci4 lalu di dalamnya saya buat sebuah tabel dengan nama todo yang memiliki 4 kolom(id[auto increment], judul, deskripsi, jadwal_selesai) jangan lupa juga untuk isi datanya.
+Sebelumnya silahkan buat databasenya terlebih dahulu, disini saya membuat database dengan nama rest_ci4 lalu di dalamnya saya buat sebuah tabel dengan nama todo yang memiliki 4 kolom(id[auto increment], nama, alamat, nomor_hp) jangan lupa juga untuk isi datanya.
 Kemudian buka file .env dan cari bagian database lalu uncomment dan sesuaikan menjadi seperti ini.
 
+![u-16](https://user-images.githubusercontent.com/62318343/88689319-e7721100-d12c-11ea-9525-057f3b318b3a.png)
 
 **7. Membuat Model**
 
-Pada folder Models silahkan buat file baru dengan nama Mtodo.php kemudian isi dengan kode berikut.
-Fungsi getTodo akan kita gunakan untuk mengambil data di dalam tabel, jika id nya kosong maka semua data akan ditampilkan, namun jika id nya ada maka akan ditampilkan data berdasarkan id.
+Pada folder Models silahkan buat file baru dengan nama Mkontak.php kemudian isi dengan kode berikut.
+
+![u-17](https://user-images.githubusercontent.com/62318343/88689321-e80aa780-d12c-11ea-90a6-fd8bb92dba74.png)
+
+Fungsi getKontak akan kita gunakan untuk mengambil data di dalam tabel, jika id nya kosong maka semua data akan ditampilkan, namun jika id nya ada maka akan ditampilkan data berdasarkan id.
 
 **8. Membuat controller**
 
-Pada folder Controllers buat sebuah file dengan nama Todo.php yang akan kita jadikan sebagai controllernya. Setelah itu sesuaikan kodenya menjadi seperti berikut.
+Pada folder Controllers buat sebuah file dengan nama Kontak.php yang akan kita jadikan sebagai controllernya. Setelah itu sesuaikan kodenya menjadi seperti berikut.
+
+![u-18](https://user-images.githubusercontent.com/62318343/88689322-e8a33e00-d12c-11ea-9f78-525492b82590.png)
+
 Disini kita menggunakan ResourceController sebagai parent dari controller yang memuat berbagai macam fungsi seperti edit, delete, dll. yang akan mempermudah kita dalam membuat CRUD.
 
-Kemudian variabel $format bertugas untuk mengatur format data yang ditampilkan dalam hal ini adalaj JSON. Saya juga membuat objek $mtodo agar bisa mengakses fungsi yang ada di dalam model Mtodo.php.
+Kemudian variabel $format bertugas untuk mengatur format data yang ditampilkan dalam hal ini adalaj JSON. Saya juga membuat objek $mkontak agar bisa mengakses fungsi yang ada di dalam model Mkontak.php.
 
 **9. Mengatur resources kontak**
 
 Buka file Routes.php kemdudian tambahkan kode berikut ini dibawah $routes->get('/', 'Home::index'); sehingga menjadi seperti berikut.
 
+![u-19](https://user-images.githubusercontent.com/62318343/88689328-e9d46b00-d12c-11ea-857b-ee64dd7554e5.png)
+
 **10. Membuat fungsi tambah data**
-Buka file Mtodo.php dan tambahkan fungsi berikut ini.
+
+Buka file Mkontak.php dan tambahkan fungsi berikut ini.
+
+![u-20](https://user-images.githubusercontent.com/62318343/88689335-ec36c500-d12c-11ea-8f32-040a8557dfa8.png)
+
 Fungsi insertData berfungsi untuk melakukan insert/menambah data ke dalam database.
 
-Kemudian buka controller Todo.php dan tambahkan juga fungsi create untuk memanggil fungsi yang ada pada model sehingga bisa menambah data.
+Kemudian buka controller Kontak.php dan tambahkan juga fungsi create untuk memanggil fungsi yang ada pada model sehingga bisa menambah data.
+
+![u-21](https://user-images.githubusercontent.com/62318343/88689340-eccf5b80-d12c-11ea-95c1-3c8b55676de8.png)
 
 **11. Menambahkan fungsi show dan edit**
-Masih di controller Todo.php tambahkan kode berikut.
+Masih di controller Kontak.php tambahkan kode berikut.
 
 **12. Menambah fungsi update**
 Buka file model Mtodo.php kemudian tambahkan fungsi updateTodo untuk melakukan update pada data.
